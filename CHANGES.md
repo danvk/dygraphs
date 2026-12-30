@@ -7,7 +7,7 @@
 - …
 
 ## Bugfixes
-- Fix highlight stoke width being stuck after pan/zoom (#422, #569, #932)
+- Fix highlight stroke width being stuck after pan/zoom (#422, #569, #932)
 
 ## Other user-visible changes
 - Link to jsDelivr as CDN as well (to keep neutral; use of CDNs in websites violates the EU-GDPR)
