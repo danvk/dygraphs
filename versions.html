@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="tdm-reservation" content="1" />
+    <title>Dygraphs — version history</title>
+
+    <link rel="stylesheet" type="text/css" href=".jslibs/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="dist/dygraph.css" />
+    <link rel="stylesheet" type="text/css" href="common/vextlnk.css" />
+    <link rel="stylesheet" type="text/css" href="site.css" />
+
+    <script type="text/javascript" src=".jslibs/jquery.min.js"></script>
+    <script type="text/javascript" src=".jslibs/bootstrap.min.js"></script>
+    <script type="text/javascript" src="dist/dygraph.js"></script>
+  </head>
+  <body>
+    <nav id="header" class="navbar navbar-default navbar-fixed-top">
+      <div class="container-fluid">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-responsive-collapse" aria-expanded="false">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <a class="navbar-brand" href="/">dygraphs</a>
+        </div><!-- /navbar-header -->
+        <div class="collapse navbar-collapse" id="navbar-responsive-collapse">
+
+          <!-- TODO(danvk): fill in relevant links here -->
+          <ul class="nav navbar-nav">
+            <li class="dropdown">
+              <a class="dropdown-toggle" id="drop3" role="button" data-toggle="dropdown" href="#">Documentation<b class="caret"></b></a>
+              <ul id="menu0" class="dropdown-menu" role="menu" aria-labelledby="drop3">
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="tutorial.html">Tutorial</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="options.html">Options Reference</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="jsdoc/symbols/Dygraph.html">API Reference</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="data.html">Data Format</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="annotations.html">Annotations</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="css.html">CSS Reference</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="versions.html">Version History</a></li>
+                <li role="separator" class="divider"></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="ie.html">Notes on Internet Explorer</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a class="dropdown-toggle" id="drop4" role="button" data-toggle="dropdown" href="#">Examples<b class="caret"></b></a>
+              <ul id="menu1" class="dropdown-menu" role="menu" aria-labelledby="drop4">
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="gallery/">Demo Gallery</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="users.html">List of Users</a></li>
+                <li role="separator" class="divider"></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="tests/">Test Cases</a></li>
+                <li role="separator" class="divider"></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="https://dygraphs.com/fiddle/">Play</a></li>
+              </ul>
+            </li>
+            <li><a class="xnavbar-link" href="download.html">Download</a></li>
+            <li class="dropdown">
+              <a class="dropdown-toggle" id="drop7" role="button" data-toggle="dropdown" href="#">Community <b class="caret"></b></a>
+              <ul id="menu4" class="dropdown-menu" role="menu" aria-labelledby="drop7">
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="http://blog.dygraphs.com/">Blog</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="https://stackoverflow.com/questions/ask?tags=dygraphs+javascript">Ask a Question</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="https://stackoverflow.com/questions/tagged/dygraphs">Stack Overflow</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="https://groups.google.com/g/dygraphs-users">Mailing List</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a class="dropdown-toggle" id="drop6" role="button" data-toggle="dropdown" href="#">Contribute <b class="caret"></b></a>
+              <ul id="menu3" class="dropdown-menu" role="menu" aria-labelledby="drop6">
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="changes.html">Contributors Guide</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="https://github.com/danvk/dygraphs">Source (Github)</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="https://github.com/danvk/dygraphs/issues">Issue Tracker</a></li>
+                <li role="presentation"><a role="menuitem" tabindex="-1" href="https://github.com/danvk/dygraphs/issues/new">Report a Bug</a></li>
+              </ul>
+            </li>
+          </ul><!-- /navbar-nav -->
+
+        </div><!-- /navbar-responsive-collapse -->
+      </div><!-- container-fluid -->
+    </nav>
+
+    <div class="container" id="main">
+      <div class="row">
+        <div class="col-lg-12">
+<h2>Version History</h2>
+
+<p>For links to download each release, see the <a href="/download.html">Downloads</a> page.</p>
+
+<table class="versions">
+  <tr>
+    <td>next<p class="date">git</p></td>
+    <td class="notes">
+      <h4>Breaking changes</h4><ul>
+        <li>…</li>
+      </ul>
+      <h4>New features</h4><ul>
+        <li>…</li>
+      </ul>
+      <h4>Bugfixes</h4><ul>
+        <li>Fix highlight stroke width being stuck after pan/zoom (<a href="https://github.com/danvk/dygraphs/issues/422">#422</a>, <a href="https://github.com/danvk/dygraphs/issues/569">#569</a>, <a href="https://github.com/danvk/dygraphs/issues/932">#932</a>)</li>
+        <li>Unbreak build with babeljs 8 (<a href="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1146315">Debian #1146315</a>)</li>
+        <li>…</li>
+      </ul>
+      <h4>Other user-visible changes</h4><ul>
+        <li>Link to jsDelivr as CDN as well (to keep neutral; use of CDNs in websites at runtime violates the EU-GDPR)</li>
+        <li>…</li>
+      </ul>
+      <h4>Internal refactors/fixes</h4><ul>
+        <li>Update phantomjs and tighten npm config for more reliability</li>
+        <li>Run GHA builds to test both npm build and Debian builds, in both trixie and sid, with npm test{,-min} afterwards, to detect problems better</li>
+        <li>Optimise images</li>
+        <li>…</li>
+      </ul>
+    </td>
+  </tr>
+  <tr id="v2.2.2">
+    <td><a href="#v2.2.2" title="link">&#x1F517;</a>v2.2.2<p class="date">2026-07-26</p></td>
+    <td class="notes">
+      <h4>New features</h4><ul>
+        <li>Define <tt>Dygraph.integerTicks</tt> (<a href="https://github.com/danvk/dygraphs/issues/925">#925</a>), <tt>Dygraph.pickDateTickGranularity</tt></li>
+        <li>Warn in console if points are out of range (<a href="https://github.com/danvk/dygraphs/issues/1050">#1050</a>)</li>
+      </ul>
+      <h4>Bugfixes</h4><ul>
+        <li>Re-add missing <tt>Dygraph.DOTTED_LINE</tt> export</li>
+        <li>Some edge cases in the crosshair plugin (<a href="https://github.com/danvk/dygraphs/issues/1034">#1034</a>, <a href="https://github.com/danvk/dygraphs/issues/1038">#1038</a>, <a href="https://github.com/danvk/dygraphs/issues/1039">#1039</a>, <a href="https://github.com/danvk/dygraphs/issues/1040">#1040</a>)</li>
+        <li>Update list of exported symbols</li>
+        <li>Drop “comments are OK on data lines” from the CSV documentation, as the CSV file format has no notion of a comment, and the current code merely strips lines beginning with an octothorpe and reportedly sometimes also parts of fields, but (obviously) the field separator can then not be used within a comment</li>
+        <li>Document that the input data should be sorted (<a href="https://github.com/danvk/dygraphs/issues/503">#503</a>)</li>
+        <li>Make date parsing more robust and in particular, allow the epoch (<a href="https://github.com/danvk/dygraphs/issues/1062">#1062</a>)</li>
+        <li>Work around breaking changes in newer node-source-map (<a href="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1134275">Debian #1134275</a>)</li>
+      </ul>
+      <h4>Other user-visible changes</h4><ul>
+        <li>Add talk link to <tt>tutorial.html</tt></li>
+        <li>Documentation: make clear that use of so-called “AI” / LLMs to prepare a contribution or to communicate with the project or its users is not permitted</li>
+        <li>Fix most broken links</li>
+      </ul>
+      <h4>Internal refactors/fixes</h4><ul>
+        <li>Switch from <tt>jsdoc-toolkit</tt> to <tt>node-jsdoc2</tt> (<a href="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1074595">Debian #1074595</a>)</li>
+        <li>Bump some package versions matching Debian bookworm and \*buntu 24.04</li>
+        <li>Add support for newer babeljs and uglifyjs3</li>
+        <li>Do not embed pre-uglified browser-pack shim, as it may break old browsers</li>
+      </ul>
+    </td>
+  </tr>
+  <tr id="v2.2.1">
+    <td><a href="#v2.2.1" title="link">&#x1F517;</a>v2.2.1<p class="date">2023-02-16</p></td>
+    <td class="notes">
+      <h4>Future incompatibilities</h4><ul>
+        <li><tt>window.smoothPlotter</tt> will not be set by <tt>extras/smooth-plotter.js</tt> any more RSN</li>
+      </ul>
+      <h4>New features</h4><ul>
+        <li>Permit initialising with <tt>[]</tt> as “no data yet” indicator (<a href="https://github.com/danvk/dygraphs/issues/597">#597</a>)</li>
+        <li>The modularisation of the test setup also allows stable access to exported functions (e.g. <tt>Dygraph._require('dygraphs/src/dygraph-utils.js').numberValueFormatter</tt>) which makes writing one’s own value formatters easier (as usual, proceed with care, exports with an underscore are internal); see &lt;https://dygraphs.com/tests/exported-symbols.html&gt; for the exposed surface</li>
+        <li>Provide Dygraph.onDOMready(cb) as lightweight jQuery(cb)/… alternative, to keep the demos/tests self-contained</li>
+      </ul>
+      <h4>Bugfixes</h4><ul>
+        <li>Fix synchroniser not calling user’s <tt>drawCallback</tt> when blocked (<a href="https://github.com/danvk/dygraphs/issues/953">#953</a>) plus do not redraw unnecessarily</li>
+        <li>Documentation fixes and improvements including self-checks where possible</li>
+        <li>Fix missing legend for <tt>x == -1</tt> (<a href="https://github.com/danvk/dygraphs/issues/1002">#1002</a>)</li>
+        <li>Allow ES6-importing the extras (<a href="https://github.com/danvk/dygraphs/issues/848">#848</a>) (<a href="https://github.com/danvk/dygraphs/issues/989">#989</a>) (<a href="https://github.com/danvk/dygraphs/issues/1009">#1009</a>)</li>
+        <li>Fix broken zoom also in the drawing test (same as <a href="https://github.com/danvk/dygraphs/issues/611">#611</a>/<a href="https://github.com/danvk/dygraphs/issues/953">#953</a>)</li>
+        <li>Resetting <tt>panEdgeFraction</tt> now works</li>
+        <li>Fix tests/unboxed-spark regression caused by PR <a href="https://github.com/danvk/dygraphs/issues/936">#936</a></li>
+        <li>Synchroniser doesn’t force x axis range if unzoomed (<a href="https://github.com/danvk/dygraphs/issues/956">#956</a>)</li>
+      </ul>
+      <h4>Other user-visible changes</h4><ul>
+        <li>Fix issue <a href="https://github.com/danvk/dygraphs/issues/611">#611</a> in the drawing demo gallery (<a href="https://github.com/danvk/dygraphs/issues/953">#953</a>)</li>
+        <li><tt>jq</tt> is now also required to build</li>
+        <li>Fix typos, wordings, apostrophes, etc.</li>
+        <li>Export <tt>pickDateTickGranularity</tt> so overriding <tt>dateTicker</tt> is easier</li>
+        <li>Error bars are now properly called high/low bands (<a href="https://github.com/danvk/dygraphs/issues/1004">#1004</a>), but the options stay the same for compatibility</li>
+        <li>Document annotations xval for Date better (<a href="https://github.com/danvk/dygraphs/issues/970">#970</a>)</li>
+        <li>Document more strongly that series labels must be unique (<a href="https://github.com/danvk/dygraphs/issues/960">#960</a>)</li>
+        <li>Remove references to nōn-existing <tt>yAxisLabelWidth</tt> option</li>
+        <li>Fix jsFiddle links from gallery</li>
+      </ul>
+      <h4>Internal refactors/fixes</h4><ul>
+        <li>Shrink <tt>tests.js</tt> source map and make its build reproducible on Debian</li>
+        <li><tt>tests/resizable.html</tt> exposes the graph object, for quick F12 in-browser use</li>
+        <li>Generate <tt>versions.html</tt> and release notes from new top-level <a href="https://github.com/danvk/dygraphs/blob/master/CHANGES.md"><tt>CHANGES.md</tt></a></li>
+        <li>Modularise dygraphs/tests setup so we can now also test the minified prod css/js (<a href="https://github.com/danvk/dygraphs/issues/1028">#1028</a>)</li>
+        <li>Generate stable orig tarballs for releases ourselves (we still use the NPM ones for binary tarballs)</li>
+        <li>Less fragility with arrow function <tt>this</tt> rebinding check</li>
+      </ul>
+    </td>
+  </tr>
+  <tr id="v2.2.0">
+    <td><a href="#v2.2.0" title="link">&#x1F517;</a>v2.2.0<p class="date">2023-01-25</p></td>
+    <td class="notes">
+      <p>This is the first “full” release after v2.1.0 with the following news:</p>
+      <h4>Breaking changes</h4><ul>
+        <li>Stop parsing the deprecated 8-digit ‘YYYYMMDD’ date format (<a href="https://github.com/danvk/dygraphs/issues/984">#984</a>) (<a href="https://github.com/danvk/dygraphs/issues/985">#985</a>) (<a href="https://github.com/danvk/dygraphs/issues/1023">#1023</a>)</li>
+        <li>GWT “support” is no longer pertinent as we cannot recompile the binary JAR; the latter is still available from the website for now</li>
+      </ul>
+      <h4>New features</h4><ul>
+        <li>Add option to colour the range selector’s veil (<a href="https://github.com/danvk/dygraphs/issues/856">#856</a>)</li>
+        <li>Add <tt>strokeStyle</tt> option to crosshair plugin (<a href="https://github.com/danvk/dygraphs/issues/955">#955</a>)</li>
+        <li>Support <tt>DocumentFragment</tt> as a result from a <tt>legendFormatter</tt> function (<a href="https://github.com/danvk/dygraphs/issues/958">#958</a>) (<a href="https://github.com/danvk/dygraphs/issues/959">#959</a>)</li>
+        <li>Add data index to <tt>legendFormatter</tt> data (<a href="https://github.com/danvk/dygraphs/issues/965">#965</a>)</li>
+        <li>Implement <tt>#RRGGBB</tt>/`#RRGGBBAA` hex colour parsing</li>
+        <li>Make <tt>animateBackgroundFade</tt> into an option</li>
+        <li>Add new <tt>resizable</tt> option using <tt>ResizeObserver</tt> on maindiv + CSS</li>
+        <li>Add offset config for legend div in follow mode (<a href="https://github.com/danvk/dygraphs/issues/946">#946</a>)</li>
+      </ul>
+      <h4>Bugfixes</h4><ul>
+        <li>Fix duplicate annotation when having duplicate points (<a href="https://github.com/danvk/dygraphs/issues/826">#826</a>)</li>
+        <li>Make sure that <tt>canvasx</tt> and <tt>canvasy</tt> properties are initialised from the start (<a href="https://github.com/danvk/dygraphs/issues/896">#896</a>)</li>
+        <li>Fix issue <a href="https://github.com/danvk/dygraphs/issues/781">#781</a> when the y range is zero (<a href="https://github.com/danvk/dygraphs/issues/909">#909</a>)</li>
+        <li>Synchroniser now calls <tt>highlightCallback</tt> (<a href="https://github.com/danvk/dygraphs/issues/935">#935</a>)</li>
+        <li>Fix <tt>drawAxes</tt> to allow one of two y axes to be drawn (<a href="https://github.com/danvk/dygraphs/issues/936">#936</a>)</li>
+        <li>LEGEND: Don’t show y if value is undefined (<a href="https://github.com/danvk/dygraphs/issues/853">#853</a>) (<a href="https://github.com/danvk/dygraphs/issues/947">#947</a>)</li>
+        <li>Fixed “Cannot read property 'length' of undefined” issue (<a href="https://github.com/danvk/dygraphs/issues/962">#962</a>) (<a href="https://github.com/danvk/dygraphs/issues/963">#963</a>)</li>
+        <li>Two fixes in the calculations of pinch-zoom (<a href="https://github.com/danvk/dygraphs/issues/990">#990</a>)</li>
+        <li>Fix for double paint of grid of x-axis (<a href="https://github.com/danvk/dygraphs/issues/1007">#1007</a>)</li>
+        <li>Fix number of days in a year (<a href="https://github.com/danvk/dygraphs/issues/1012">#1012</a>)</li>
+        <li>Fix <tt>labelsKMB</tt> and <tt>labelsKMG2</tt> (<a href="https://github.com/danvk/dygraphs/issues/571">#571</a>) (<a href="https://github.com/danvk/dygraphs/issues/994">#994</a>) (<a href="https://github.com/danvk/dygraphs/issues/1022">#1022</a>)</li>
+        <li>Fix label position in <tt>onmouseover</tt> legend mode was never updated</li>
+        <li>Fix several cases of mispositioning/missizing by enabling elements before using <tt>offsetWidth</tt> etc.</li>
+        <li>Make it possible to use <tt>logscale</tt> (and <tt>sigma</tt>, <tt>wilsonInterval</tt>) per-axis (<a href="https://github.com/danvk/dygraphs/issues/986">#986</a>)</li>
+      </ul>
+      <h4>Other user-visible changes</h4><ul>
+        <li>Documentation is now shipped (mostly self-contained) in the release</li>
+        <li>Tests that use Google JSAPI are now marked ⚠ and no other external content is loaded anywhere</li>
+        <li>Calculate legend positioning relative to closest data point (<a href="https://github.com/danvk/dygraphs/issues/1013">#1013</a>)</li>
+        <li>Add missing documentation about annotations <tt>xval</tt> option (<a href="https://github.com/danvk/dygraphs/issues/992">#992</a>)</li>
+        <li>source mapping URLs are now correct (<a href="https://github.com/danvk/dygraphs/issues/1027">#1027</a>)</li>
+        <li>Ship ES5 versions of extras (<a href="https://github.com/danvk/dygraphs/issues/952">#952</a>), use them in examples</li>
+        <li>Fix documentation/website HTML/CSS/JS bugs (<a href="https://github.com/danvk/dygraphs/issues/979">#979</a>) (<a href="https://github.com/danvk/dygraphs/issues/1008">#1008</a>)</li>
+        <li>On the website, external links are now clearly labelled</li>
+        <li>The documentation and website now have browsable subdirectories by manually generated directory index files</li>
+        <li>Link to UNPKG as CDN as well (to keep neutral; use of CDNs in websites at runtime violates the EU-GDPR)</li>
+        <li>Most issues with right-to-left languages should now be fixed (<a href="https://github.com/danvk/dygraphs/issues/1019">#1019</a>)</li>
+        <li>Document that Dygraph will misbehave if the main div has padding</li>
+      </ul>
+      <h4>Internal refactors/fixes</h4><ul>
+        <li>Use link href, not link src (<a href="https://github.com/danvk/dygraphs/issues/904">#904</a>)</li>
+        <li>Add missing semicolon in externs (<a href="https://github.com/danvk/dygraphs/issues/964">#964</a>)</li>
+        <li>Large build system improvements relying in large parts on Debian and GHA</li>
+        <li>Full licence review as part of uploading to Debian (<a href="https://github.com/danvk/dygraphs/issues/1024">#1024</a>) (<a href="https://github.com/danvk/dygraphs/issues/1025">#1025</a>) (<a href="https://github.com/danvk/dygraphs/issues/1029">#1029</a>); drop embedded code copies</li>
+        <li>Fix some JSDoc warnings</li>
+        <li>Update to contemporary versions of Python 3, jQuery, Babel, etc.</li>
+        <li>Add copies of design documents that were previously only available on Google Docs or part of GitHub issues to offline documentation</li>
+        <li>Nuke useless semicola after function declaration bodies</li>
+        <li>Fix closure type annotation in <tt>hairlines.js</tt></li>
+        <li>Remove already commented-out obsolete, or redundant, code</li>
+      </ul>
+    </td>
+  </tr>
+  <tr id="v2.1.0">
+    <td><a href="#v2.1.0" title="link">&#x1F517;</a>v2.1.0<p class="date">2017-12-08</p></td>
+    <td class="notes">
+      <h4>New features</h4><ul>
+        <li>Double click event can be captured and cancelled by plugins (<a href="https://github.com/danvk/dygraphs/issues/840">#840</a>)</li>
+        <li><tt>setAnnotations</tt>’ second parameter is now an optional boolean (<a href="https://github.com/danvk/dygraphs/issues/851">#851</a>)</li>
+        <li>Add <tt>pixelRatio</tt> option, which may allow improved performance on smaller screens by controlling the canvas’ pixel ratio (<a href="https://github.com/danvk/dygraphs/issues/877">#877</a>)</li>
+        <li>x axis label and tick logic can now operate at millisecond-level granularity (<a href="https://github.com/danvk/dygraphs/issues/893">#893</a>)</li>
+      </ul>
+      <h4>Bug fixes</h4><ul>
+        <li>Repair a bug in “Custom interaction models” demo (<a href="https://github.com/danvk/dygraphs/issues/825">#825</a>)</li>
+      </ul>
+      <h4>Internal refactors/fixes</h4><ul>
+        <li>Fix various spelling mistakes (<a href="https://github.com/danvk/dygraphs/issues/844">#844</a>)</li>
+        <li>Fix a couple of type signatures in <tt>dygraph-externs.js</tt> (<a href="https://github.com/danvk/dygraphs/issues/859">#859</a>)</li>
+      </ul>
+    </td>
+  </tr>
+  <tr id="v2.0.0">
+    <td><a href="#v2.0.0" title="link">&#x1F517;</a>v2.0.0<p class="date">2017-01-11</p></td>
+    <td class="notes">
+      <h4>Breaking changes</h4><ul>
+        <li>JS files were renamed to <tt>dygraph.js</tt> and <tt>dygraph.min.js</tt>.</li>
+        <li>There’s now a <tt>dygraph.css</tt> file that you must include.</li>
+        <li>Dropped support for old IE and other non-standard browsers. dygraphs works in IE11. I’m not sure about IE9 and IE10.</li>
+        <li>Double-click to unzoom zooms all the way out (and ignores <tt>valueRange</tt>).</li>
+        <li>Dropped old-style per-axis/per-series options.</li>
+      </ul>
+      <h4>New features</h4><ul>
+        <li>Add a <tt>legendFormatter</tt> option (<a href="https://github.com/danvk/dygraphs/issues/683">#683</a>)</li>
+        <li><tt>this</tt> is the Dygraph object in all callbacks</li>
+        <li>pass through (row, col) to <tt>valueFormatter</tt></li>
+        <li>Option to not sync range in <tt>extras/synchronizer.js</tt></li>
+        <li>Additional options for styling the range selector</li>
+        <li><tt>getRowForX</tt> method</li>
+        <li><tt>setVisibility</tt> can set the visibility of multiple series at once.</li>
+        <li>crosshair plugin extra</li>
+        <li>rebase/straw broom plugin (<a href="https://github.com/danvk/dygraphs/issues/590">#590</a>)</li>
+        <li><tt>highlightSeriesBackgroundColor</tt> option</li>
+        <li><tt>yAxisExtremes()</tt> method.</li>
+        <li>Passing strings in native format now throws. (Previously it kinda sorta worked.)</li>
+      </ul>
+      <h4>Bug fixes</h4><ul>
+        <li>Selections are always cleared with animations</li>
+        <li>synchronizer calls previously-set callbacks</li>
+        <li>synchronizer only syncs when graphs are ready</li>
+        <li>Reset on synchronized graphs failed (<a href="https://github.com/danvk/dygraphs/issues/524">#524</a>)</li>
+        <li>fix to improve synchronizer performance (<a href="https://github.com/danvk/dygraphs/issues/658">#658</a>)</li>
+        <li>binary search bug fix in synchronizer</li>
+        <li>Fix range selection when chart is located inside fullscreen element (<a href="https://github.com/danvk/dygraphs/issues/576">#576</a>)</li>
+        <li><tt>fillAlpha</tt> can be set per-series when <tt>fillGraph</tt> is set.</li>
+        <li><tt>xRangePad</tt> was ignored on unzoom (<a href="https://github.com/danvk/dygraphs/issues/657">#657</a>)</li>
+        <li>Allow selected points where canvas-y coordinate is 0 (<a href="https://github.com/danvk/dygraphs/issues/692">#692</a>)</li>
+        <li>Using <tt>valueRange</tt> with <tt>logscale</tt> and <tt>yRangePad</tt> has unexpected results (<a href="https://github.com/danvk/dygraphs/issues/661">#661</a>)</li>
+        <li>With <tt>drawGapEdgePoints</tt>, unwanted point often drawn at beginning of chart (<a href="https://github.com/danvk/dygraphs/issues/745">#745</a>)</li>
+      </ul>
+      <h4>Other user-visible changes</h4><ul>
+        <li><tt>legend: follow</tt> positioning changes</li>
+      </ul>
+      <h4>Internal refactors</h4><ul>
+        <li>Code moved into a <tt>src/</tt> directory</li>
+        <li>Tests use Mocha instead of jstd</li>
+        <li>dygraphs is split into ES6 modules and uses some ES6 features (e.g. arrows and destructuring).</li>
+        <li>dygraphs is built using Babel and browserify</li>
+        <li>Code coverage is tracked continuously</li>
+        <li>Bundle size is now tracked continuously</li>
+      </ul>
+    </td>
+  </tr>
+  <tr id="v1.1.1">
+    <td><a href="#v1.1.1" title="link">&#x1F517;</a>v1.1.1<p class="date">2015-06-01</p></td>
+    <td class="notes">
+      <ul>
+        <li>Set <tt>this</tt> to the dygraph in all callbacks.</li>
+        <li>Minor bug fixes.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr id="v1.1.0">
+    <td><a href="#v1.1.0" title="link">&#x1F517;</a>v1.1.0<p class="date">2014-12-03</p></td>
+    <td class="notes">
+      <h4>Highlights</h4><ul>
+        <li>dygraphs is now “retina” compatible.</li>
+        <li>Dramatically improved performance for filled charts (i.e. <tt>fillGraph</tt>)</li>
+        <li>More sensible date ticks: “Jan 08” → “Jan 2008”, “29Jan” → “29 Jan”</li>
+        <li>Using a non-existent option now throws (with <tt>dygraph-combined-dev.js</tt>)</li>
+        <li>x-axis log scales</li>
+        <li>The <tt>labelsUTC</tt> option forces UTC formatting for all labels.</li>
+        <li>The new DataHandler system allows for more flexibility in data loading.</li>
+        <li>dygraphs has shrunk, because we moved some stuff into “extras” (133 KiB → 122 KiB)</li>
+      </ul>
+      <p>This will be the last major release to support browsers without a native &lt;canvas&gt; implementation. See <a href="http://blog.dygraphs.com/2014/12/dygraphs-110.html">blog post</a> for more details.</p>
+    </td>
+  </tr>
+  <tr id="v1.0.1">
+    <td><a href="#v1.0.1" title="link">&#x1F517;</a>v1.0.1<p class="date">2013-08-29</p></td>
+    <td class="notes">
+      <p>Minor bug fixes and updates to web site.</p>
+    </td>
+  </tr>
+  <tr id="v1.0.0">
+    <td><a href="#v1.0.0" title="link">&#x1F517;</a>v1.0.0<p class="date">2013-08-14</p></td>
+    <td class="notes">
+      <p>Initial Release. See <a href="http://blog.dygraphs.com/2013/08/announcing-dygraphs-100.html">blog post</a>.</p>
+    </td>
+  </tr>
+</table>
+
+    </div> <!--  .col-lg-12 -->
+  </div>  <!-- /div.row -->
+</div>  <!-- /div#main.container -->
+
+<!-- TODO(danvk): add a real footer -->
+<!--@@@IFIMPRINT:<div class="container" style="border:1px solid green; margin-bottom:1ex;">@@@PLACE_IMPRINT_LINK_HERE_IF_NECESSARY@@@</div>:FIIMPRINT@@@-->
+
+  </body>
+</html>
